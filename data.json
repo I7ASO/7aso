@@ -1,0 +1,194 @@
+{
+  "site": {
+    "name": "7ASO",
+    "tagline": {
+      "en": "Building ideas into digital projects.",
+      "ar": "أحوّل الأفكار إلى مشاريع رقمية."
+    },
+    "description": {
+      "en": "My personal space for projects, resources and the links I use.",
+      "ar": "مساحتي الشخصية لمشاريعي وملفاتي وروابطي."
+    },
+    "location": {
+      "en": "Bahrain",
+      "ar": "البحرين"
+    },
+    "availability": {
+      "en": "Always building",
+      "ar": "أعمل على أفكار جديدة"
+    },
+    "email": ""
+  },
+  "navigation": [
+    {
+      "id": "projects",
+      "label": {
+        "en": "Projects",
+        "ar": "المشاريع"
+      },
+      "icon": "lucide:layers"
+    },
+    {
+      "id": "files",
+      "label": {
+        "en": "Files",
+        "ar": "الملفات"
+      },
+      "icon": "lucide:folder-down"
+    },
+    {
+      "id": "links",
+      "label": {
+        "en": "Links",
+        "ar": "روابطي"
+      },
+      "icon": "lucide:link"
+    },
+    {
+      "id": "about",
+      "label": {
+        "en": "About",
+        "ar": "عني"
+      },
+      "icon": "lucide:user-round"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Axis",
+      "category": {
+        "en": "Discord ecosystem",
+        "ar": "منظومة ديسكورد"
+      },
+      "description": {
+        "en": "Discord bots and tools for support, community and server management.",
+        "ar": "بوتات وأدوات ديسكورد للدعم والمجتمعات وإدارة السيرفرات."
+      },
+      "status": {
+        "en": "In development",
+        "ar": "قيد التطوير"
+      },
+      "icon": "simple-icons:discord",
+      "url": "https://axis.vortexstudio-official.workers.dev",
+      "featured": true
+    },
+    {
+      "name": "VORTEX STUDIO",
+      "category": {
+        "en": "Creative technology",
+        "ar": "تقنية وإبداع"
+      },
+      "description": {
+        "en": "A creative technology studio for bots, websites, scripts and digital tools.",
+        "ar": "استوديو تقني إبداعي للبوتات والمواقع والسكربتات والأدوات الرقمية."
+      },
+      "status": {
+        "en": "Active",
+        "ar": "نشط"
+      },
+      "icon": "simple-icons:cloudflare",
+      "url": "https://discord.gg/PxRHvCJfPd",
+      "featured": true
+    },
+    {
+      "name": "Rwab6i",
+      "category": {
+        "en": "Web platform",
+        "ar": "منصة ويب"
+      },
+      "description": {
+        "en": "A personal profile-links platform concept.",
+        "ar": "فكرة منصة للروابط والملفات الشخصية."
+      },
+      "status": {
+        "en": "Planning",
+        "ar": "في مرحلة التخطيط"
+      },
+      "icon": "lucide:panels-top-left",
+      "url": "",
+      "featured": false
+    }
+  ],
+  "files": [],
+  "socials": [
+    {
+      "name": "GitHub",
+      "handle": "@i7aso",
+      "url": "https://github.com/i7aso",
+      "icon": "simple-icons:github",
+      "note": {
+        "en": "Code & repositories",
+        "ar": "الأكواد والمستودعات"
+      }
+    },
+    {
+      "name": "YouTube",
+      "handle": "7ASO",
+      "url": "https://youtube.com/@7ASO",
+      "icon": "simple-icons:youtube",
+      "note": {
+        "en": "Videos & updates",
+        "ar": "الفيديوهات والتحديثات"
+      }
+    },
+    {
+      "name": "Discord",
+      "handle": "7ASO",
+      "url": "https://discord.gg/PxRHvCJfPd",
+      "icon": "simple-icons:discord",
+      "note": {
+        "en": "Community",
+        "ar": "المجتمع"
+      }
+    },
+    {
+      "name": "TikTok",
+      "handle": "@i_7aso_",
+      "url": "https://www.tiktok.com/@i_7aso_",
+      "icon": "simple-icons:tiktok",
+      "note": {
+        "en": "Short videos",
+        "ar": "مقاطع قصيرة"
+      }
+    }
+  ],
+  "about": {
+    "title": {
+      "en": "A little about me",
+      "ar": "نبذة عني"
+    },
+    "text": {
+      "en": "I'm 7ASO. I enjoy building digital projects, experimenting with technology and learning new things. This website brings my work and useful resources together.",
+      "ar": "أنا 7ASO. أحب تطوير المشاريع الرقمية وتجربة التقنيات وتعلّم أشياء جديدة. هذا الموقع يجمع أعمالي ومواردي المفيدة في مكان واحد."
+    },
+    "highlights": [
+      {
+        "label": {
+          "en": "Focus",
+          "ar": "اهتماماتي"
+        },
+        "value": {
+          "en": "Web · Discord · Roblox",
+          "ar": "الويب · ديسكورد · روبلوكس"
+        }
+      },
+      {
+        "label": {
+          "en": "Studio",
+          "ar": "الاستوديو"
+        },
+        "value": {
+          "en": "VORTEX STUDIO",
+          "ar": "VORTEX STUDIO"
+        }
+      }
+    ]
+  },
+  "footer": {
+    "note": {
+      "en": "Made with curiosity.",
+      "ar": "صُنع بدافع الفضول."
+    },
+    "copyright": "7ASO"
+  }
+}

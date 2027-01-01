@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9fc">
+  <meta name="description" content="7ASO — projects, files and links.">
+  <title>7ASO — Personal Space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.iconify.design/iconify-icon/2.3.0/iconify-icon.min.js"></script>
+</head>
+<body>
+  <div class="page-glow"></div>
+  <header class="topbar shell">
+    <a class="brand" href="#home"><span class="brand-mark">7</span><span id="brandName">7ASO</span></a>
+    <nav id="navigation" class="nav"></nav>
+    <button id="languageButton" class="language-button" type="button">عربي</button>
+  </header>
+  <main id="app">
+    <section class="hero shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span><span id="availability"></span><span class="eyebrow-divider">/</span><span id="location"></span></div>
+        <p class="hero-overline">PERSONAL WEBSITE <span>—</span> 7ASO</p>
+        <h1 id="heroTitle"></h1>
+        <p class="hero-description" id="heroDescription"></p>
+        <div class="hero-buttons"><a class="button button-blue" href="#projects" id="exploreButton"></a><a class="button button-white" href="#links" id="linksButton"></a></div>
+        <div class="hero-meta"><span><iconify-icon icon="lucide:code-2"></iconify-icon> DIGITAL CREATOR</span><span>© <b id="year"></b> 7ASO</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-grid"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card"><span class="art-card-top">PERSONAL / 001</span><strong>7<span>ASO</span></strong><div class="art-card-bottom"><span>CREATE</span><span>BUILD</span><span>LEARN</span></div></div>
+        <div class="floating-chip chip-cloud"><iconify-icon icon="simple-icons:cloudflare"></iconify-icon> CLOUDFLARE</div>
+        <div class="floating-chip chip-code"><iconify-icon icon="lucide:braces"></iconify-icon> WEB PROJECTS</div>
+      </div>
+    </section>
+    <section class="section shell" id="projects">
+      <div class="section-head"><div><p class="eyebrow-label" id="projectsKicker"></p><h2 id="projectsTitle"></h2></div><span class="section-index">01 / 04</span></div>
+      <div id="projectGrid" class="project-grid"></div>
+    </section>
+    <section class="section shell" id="files">
+      <div class="section-head"><div><p class="eyebrow-label" id="filesKicker"></p><h2 id="filesTitle"></h2></div><span class="section-index">02 / 04</span></div>
+      <div id="filesList" class="files-list"></div>
+    </section>
+    <section class="section shell" id="links">
+      <div class="section-head"><div><p class="eyebrow-label" id="linksKicker"></p><h2 id="linksTitle"></h2></div><span class="section-index">03 / 04</span></div>
+      <div id="socialList" class="social-list"></div>
+    </section>
+    <section class="section shell about-section" id="about">
+      <div class="section-head"><div><p class="eyebrow-label" id="aboutKicker"></p><h2 id="aboutTitle"></h2></div><span class="section-index">04 / 04</span></div>
+      <div class="about-layout"><p id="aboutText" class="about-text"></p><div id="highlights" class="highlights"></div></div>
+    </section>
+  </main>
+  <footer class="footer shell"><a class="footer-brand" href="#home">7ASO<span>.SPACE</span></a><span id="footerNote"></span><a href="#home" id="topLink"></a></footer>
+  <div id="loadError" class="load-error" hidden>Couldn't load data.json. Make sure the file is beside index.html.</div>
+  <script src="script.js"></script>
+</body>
+</html>
