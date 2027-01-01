@@ -69,7 +69,7 @@
         "ar": "قيد التطوير"
       },
       "icon": "simple-icons:discord",
-      "url": "https://axis.vortexstudio-official.workers.dev",
+      "url": "https://axis.vorteam.workers.dev",
       "featured": true
     },
     {
@@ -137,8 +137,8 @@
       "url": "https://discord.gg/PxRHvCJfPd",
       "icon": "simple-icons:discord",
       "note": {
-        "en": "Community",
-        "ar": "المجتمع"
+        "en": "Basic account",
+        "ar": "الحساب الاساسي"
       }
     },
     {
@@ -159,7 +159,7 @@
     },
     "text": {
       "en": "I'm 7ASO. I enjoy building digital projects, experimenting with technology and learning new things. This website brings my work and useful resources together.",
-      "ar": "أنا 7ASO. أحب تطوير المشاريع الرقمية وتجربة التقنيات وتعلّم أشياء جديدة. هذا الموقع يجمع أعمالي ومواردي المفيدة في مكان واحد."
+      "ar": " ان حسو أحب تطوير المشاريع الرقمية وتجربة التقنيات وتعلّم أشياء جديدة. هذا الموقع يجمع أعمالي ومواردي المفيدة في مكان واحد."
     },
     "highlights": [
       {
